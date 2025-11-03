@@ -20,6 +20,7 @@ DEFAULT_SCOPES = [
 
 def get_user_credentials(credentials_path: str, token_path: str = "data/token.json", 
                          scopes: Sequence[str] = DEFAULT_SCOPES,) -> Credentials:
+    
     token_file = Path(token_path)
     creds: Credentials | None = None
 
